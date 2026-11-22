@@ -142,5 +142,41 @@
     "status": "agendado-externo",
     "agendado": "2027-01-01T09:00:00",
     "criado": "2026-11-20T14:08:06.210623"
+  },
+  {
+    "texto": "Quem tem um _porquê_ para viver suporta quase qualquer *como.*",
+    "autor": "Friedrich Nietzsche",
+    "obra": "Crepúsculo dos Ídolos, Máximas e Flechas, 12",
+    "confianca": "alta",
+    "legenda": "Propósito vem antes de resistência.\n\nSem o porquê, qualquer dificuldade parece grande demais.\n\nSiga para mais frases e reflexões.\n\n#mentalidade #napoleonhill #estrategia #filosofia #disciplina",
+    "estilo": "tweet_claro",
+    "arquivo": "posts/2027-01-04-13.png",
+    "status": "agendado-externo",
+    "agendado": "2027-01-04T09:00:00",
+    "criado": "2026-11-22T16:06:12.624989"
+  },
+  {
+    "texto": "O segredo da existência humana não está só em viver, mas em *saber para que se vive.*",
+    "autor": "Fiódor Dostoiévski",
+    "obra": "Os Irmãos Karamazov",
+    "confianca": "media",
+    "legenda": "Tradução e trecho variam entre edições. Confira na sua edição antes de postar.\n\nA pergunta de Dostoiévski continua a mesma: viver para quê?\n\nSiga para mais frases e reflexões.\n\n#mentalidade #napoleonhill #estrategia #filosofia #disciplina",
+    "estilo": "semibold_cinza",
+    "arquivo": "posts/2027-01-06-14.png",
+    "status": "agendado-externo",
+    "agendado": "2027-01-06T09:00:00",
+    "criado": "2026-11-22T16:06:12.800019"
+  },
+  {
+    "texto": "Nenhum vento é favorável para quem não sabe *a que porto quer chegar.*",
+    "autor": "Sêneca",
+    "obra": "Cartas a Lucílio",
+    "confianca": "alta",
+    "legenda": "Sem um destino claro, todo esforço corre o risco de se dissipar no caos das circunstâncias.\n\nNa Carta 71 a Lucílio, Sêneca nos lembra que a disciplina e o foco dependem fundamentalmente da clareza do propósito. Viver à deriva é entregar o próprio tempo à sorte.\n\nSiga para mais frases e reflexões.\n\n#mentalidade #napoleonhill #estrategia #filosofia #disciplina",
+    "estilo": "tweet_escuro",
+    "arquivo": "posts/2027-01-08-15.png",
+    "status": "agendado-externo",
+    "agendado": "2027-01-08T09:00:00",
+    "criado": "2026-11-22T16:06:12.976077"
   }
 ]
