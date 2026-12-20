@@ -214,5 +214,41 @@
     "status": "agendado-externo",
     "agendado": "2027-01-15T09:00:00",
     "criado": "2026-12-14T00:14:48.924157"
+  },
+  {
+    "texto": "O homem nobre é exigente consigo mesmo; o homem medíocre *exige dos outros.*",
+    "autor": "Confúcio",
+    "obra": "Os Analectos",
+    "confianca": "alta",
+    "legenda": "A verdadeira disciplina começa quando você para de cobrar do mundo a postura que você mesmo ainda não conquistou.\n\nEm Os Analectos, Confúcio traça a fronteira entre a mediocridade e o autoaperfeiçoamento. Quem busca controlar os outros antes de dominar os próprios impulsos desperdiça energia culpando circunstâncias. O propósito não se constrói no discurso, mas na severidade com a própria conduta.\n\nSiga para mais frases e reflexões.\n\n#mentalidade #napoleonhill #estrategia #filosofia #disciplina",
+    "estilo": "caixa_alta",
+    "arquivo": "posts/2027-01-18-19.png",
+    "status": "agendado-externo",
+    "agendado": "2027-01-18T09:00:00",
+    "criado": "2026-12-20T13:55:01.359905"
+  },
+  {
+    "texto": "Das coisas existentes, algumas dependem de nós; outras *não dependem de nós.*",
+    "autor": "Epicteto",
+    "obra": "Enchirídion",
+    "confianca": "alta",
+    "legenda": "Quase todo o sofrimento mental nasce da tentativa inútil de governar o que não nos pertence.\n\nLogo na abertura de seu manual, Epicteto estabelece o alicerce de toda a serenidade estoica: a dicotomia do controle. A paz de espírito não vem da ausência de problemas, mas da clareza implacável de separar aquilo que cabe a você daquilo que é obra do acaso.\n\nSiga para mais frases e reflexões.\n\n#mentalidade #napoleonhill #estrategia #filosofia #disciplina",
+    "estilo": "escuro_leve",
+    "arquivo": "posts/2027-01-20-20.png",
+    "status": "agendado-externo",
+    "agendado": "2027-01-20T09:00:00",
+    "criado": "2026-12-20T13:55:04.604315"
+  },
+  {
+    "texto": "Na estratégia, é essencial ver o que está longe como se estivesse perto e o que está perto *como se estivesse longe.*",
+    "autor": "Miyamoto Musashi",
+    "obra": "O Livro dos Cinco Anéis",
+    "confianca": "alta",
+    "legenda": "Perder a visão do todo ao focar no perigo imediato é o erro que antecede a derrota.\n\nNo Livro dos Cinco Anéis, Musashi ensina que o guerreiro não pode se deixar cegar pela urgência do confronto direto nem esquecer o horizonte estratégico. Manter a mente calma permite antecipar o distante e neutralizar o erro que está diante dos olhos.\n\nSiga para mais frases e reflexões.\n\n#mentalidade #napoleonhill #estrategia #filosofia #disciplina",
+    "estilo": "tweet_claro",
+    "arquivo": "posts/2027-01-22-21.png",
+    "status": "agendado-externo",
+    "agendado": "2027-01-22T09:00:00",
+    "criado": "2026-12-20T13:55:04.846685"
   }
 ]
